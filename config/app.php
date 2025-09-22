@@ -211,5 +211,6 @@ return [
     'aliases' => Facade::defaultAliases()->merge([
         // 'ExampleClass' => App\Example\ExampleClass::class,
     ])->toArray(),
+    'Sistem Toko Mahasiswa' => env('APP_NAME', 'Laravel')
 
 ];
